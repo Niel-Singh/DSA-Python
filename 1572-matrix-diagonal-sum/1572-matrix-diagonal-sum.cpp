@@ -5,9 +5,9 @@ public:
         int sum = 0;
 
         for (int i = 0; i < m; i++) {
-            sum += mat[i][i]; // Primary diagonal
+            sum += mat[i][i];
             if (i != m - 1 - i) {
-                sum += mat[i][m - 1 - i]; // Secondary diagonal (skip center if shared)
+                sum += mat[i][m - 1 - i];
             }
         }
 
