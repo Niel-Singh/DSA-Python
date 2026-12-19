@@ -6,6 +6,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1572-matrix-diagonal-sum](https://github.com/Niel-Singh/DSA-Python/tree/main/1572-matrix-diagonal-sum/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Niel-Singh/DSA-Python/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -14,10 +15,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Niel-Singh/DSA-Python/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Niel-Singh/DSA-Python/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Niel-Singh/DSA-Python/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Niel-Singh/DSA-Python/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
