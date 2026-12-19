@@ -40,6 +40,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/Niel-Singh/DSA-Python/tree/main/0002-add-two-numbers/) | Medium |
 | [0258-add-digits](https://github.com/Niel-Singh/DSA-Python/tree/main/0258-add-digits/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -49,4 +50,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/Niel-Singh/DSA-Python/tree/main/0258-add-digits/) | Easy |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/Niel-Singh/DSA-Python/tree/main/0002-add-two-numbers/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/Niel-Singh/DSA-Python/tree/main/0002-add-two-numbers/) | Medium |
 <!---LeetCode Topics End-->
